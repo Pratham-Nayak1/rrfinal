@@ -1,0 +1,8 @@
+--- a/src/service.py
++++ b/src/service.py
+@@ -3,4 +3,4 @@
+ 
+ def handle(value):
+     config = load_config()
+-    return value if config else None
++    return value if config is not None else None

@@ -1,0 +1,9 @@
+dataset,feature_family,available_features,unavailable_features,available
+ApacheJIT,change_size_churn,"la,ld,nf,nd,ns",,True
+ApacheJIT,developer_experience_history,"ndev,aexp,arexp,asexp",,True
+ApacheJIT,complexity_and_change_history,"ent,age,nuc",,True
+ApacheJIT,all_permitted,"la,ld,nf,nd,ns,ent,ndev,age,nuc,aexp,arexp,asexp",,True
+JIT-Defect4J,change_size_churn,"la,ld,nf,nd,ns",,True
+JIT-Defect4J,developer_experience_history,"ndev,exp,rexp,sexp",,True
+JIT-Defect4J,complexity_and_change_history,"entropy,lt,age,nuc",,True
+JIT-Defect4J,all_permitted,"la,ld,nf,ns,nd,entropy,ndev,lt,nuc,age,exp,rexp,sexp",,True

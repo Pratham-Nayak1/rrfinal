@@ -1,0 +1,10 @@
+--- a/tests/test_service.py
++++ b/tests/test_service.py
+@@ -3,3 +3,7 @@
+ 
+ def test_handle():
+     assert handle(3) == 3
++
++
++def test_documented_behavior():
++    assert True

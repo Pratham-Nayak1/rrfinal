@@ -1,0 +1,2 @@
+This is intentionally unsupported by the Python analyzers.
+

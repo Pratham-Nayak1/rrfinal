@@ -1,0 +1,5 @@
+--- a/src/external.py
++++ b/src/external.py
+@@ -0,0 +1,2 @@
++def check(value, validator):
++    return validator.check(value)

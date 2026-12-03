@@ -1,0 +1,9 @@
+--- a/src/service.py
++++ b/src/service.py
+@@ -1,5 +1,5 @@
+ def call(client):
+     try:
+         return client.fetch()
+-    except LookupError:
++    except Exception:
+         return None

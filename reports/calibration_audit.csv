@@ -1,0 +1,4 @@
+dataset,split,model,brier_score,expected_calibration_error,calibration_bins,source
+ApacheJIT,validation,random_forest,0.15655115640476713,0.09614678865113804,10,evaluation_calibration_metrics.csv
+JIT-Defect4J,official_valid,random_forest_balanced,0.0714107553743343,0.013607252218776327,8,train_fit_validation_scored
+JIT-Defect4J,official_valid,hist_gradient_boosting,0.07104680098387142,0.026039686168673182,8,train_fit_validation_scored

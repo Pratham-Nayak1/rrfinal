@@ -1,0 +1,26 @@
+column,observed_dtype,train_missing,train_unique,train_example,role,used_by_benchmark
+project,object,0,21,ant-ivy,group key; excluded predictor,False
+parent_hashes,object,0,16311,138a20ef063fa3e2b97074f599124d2fcc94545d,identifier metadata,False
+commit_hash,object,0,16374,2a5a07fcb1a24fded957d260f9a9df988323db19,identifier,False
+author_name,object,0,193,Xavier Hanin,identity; excluded predictor,False
+author_email,object,0,202,xavier@apache.org,identity; excluded predictor,False
+author_date,object,0,16249,Thu Jun 16 18:36:46 2005 +0000,metadata; excluded predictor,False
+author_date_unix_timestamp,object,0,16249,1118947006,chronology only,False
+commit_message,object,0,14910,publish task now uses srcivypattern for ivy files finding for delivery,text; excluded predictor,False
+la,object,0,1190,28,prediction-time numeric expert feature,True
+ld,object,0,715,12,prediction-time numeric expert feature,True
+fileschanged,object,0,10290,"src/java/fr/jayasoft/ivy/Ivy.java,CAS_DELIMITER,src/java/fr/jayasoft/ivy/ant/IvyPublish.java,CAS_DELIMITER",path list; excluded predictor,False
+nf,object,0,81,2,prediction-time numeric expert feature,True
+ns,object,0,8,1,prediction-time numeric expert feature,True
+nd,object,0,33,2,prediction-time numeric expert feature,True
+entropy,object,0,6044,0.8112781244591328,prediction-time numeric expert feature,True
+ndev,object,0,19,1,prediction-time numeric expert feature,True
+lt,object,0,5819,849.0,prediction-time numeric expert feature,True
+nuc,object,0,406,3,prediction-time numeric expert feature,True
+age,object,0,14831,0.2997685185185185,prediction-time numeric expert feature,True
+exp,object,0,1202,4.0,prediction-time numeric expert feature,True
+rexp,object,0,16103,3.9979999556162182,prediction-time numeric expert feature,True
+sexp,object,0,1477,1.0,prediction-time numeric expert feature,True
+classification,object,0,6,None,auxiliary metadata; excluded,False
+fix,object,0,2,False,timing/provenance unresolved; excluded,False
+is_buggy_commit,bool,0,2,True,target,False

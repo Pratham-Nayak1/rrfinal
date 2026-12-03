@@ -1,0 +1,8 @@
+--- a/src/api.py
++++ b/src/api.py
+@@ -1,4 +1,2 @@
+ def get_user(users, user_id):
+-    if not isinstance(user_id, int):
+-        return None
+-    return users.get(user_id)
++    return users[user_id]

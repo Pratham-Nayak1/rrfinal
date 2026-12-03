@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.playwright-cli/
+.playwright-mcp/
+.venv/
+streamlit.log
+*.log
+reports/static_analysis_evaluation/
+tmp/
+~/

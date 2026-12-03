@@ -1,0 +1,10 @@
+--- a/src/client.py
++++ b/src/client.py
+@@ -1,5 +1,5 @@
+ def fetch(client):
+     try:
+         return client.get()
+-    except TimeoutError as exc:
+-        raise ServiceError('upstream timeout') from exc
++    except Exception:
++        return None

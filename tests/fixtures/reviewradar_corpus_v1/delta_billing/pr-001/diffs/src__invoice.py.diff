@@ -1,0 +1,5 @@
+--- a/src/invoice.py
++++ b/src/invoice.py
+@@ -0,0 +1,2 @@
++def calculate_total(items):
++    return sum(item.price for item in items)

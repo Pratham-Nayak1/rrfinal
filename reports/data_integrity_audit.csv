@@ -1,0 +1,10 @@
+scope,rule,rows_before,rows_after,excluded_rows,action
+pre_2018_development,development_date_scope,87357,87357,0,Keep author_date before 2018-01-01 UTC; final-test rows are out of scope
+pre_2018_development,required_columns_present,87357,87357,0,No row filtering; missing columns=[]
+pre_2018_development,nonmissing_project,87357,87357,0,Exclude missing project only for coverage table
+pre_2018_development,boolean_buggy_label,87357,87357,0,No relabeling; invalid labels would be excluded from coverage
+pre_2018_development,parseable_author_date,87357,87357,0,No imputation or date coercion into a valid value
+pre_2018_development,year_matches_utc_author_date,87357,86202,1155,Audit only; chronological split uses author_date
+pre_2018_development,unique_commit_id,87357,87357,0,Audit only; do not silently deduplicate
+pre_2018_development,exact_duplicate_rows,87357,87357,0,Audit only; do not silently deduplicate
+pre_2018_development,final_audit_scope,87357,87357,0,No rows are removed by the audit implementation

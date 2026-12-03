@@ -1,0 +1,8 @@
+--- a/src/errors.py
++++ b/src/errors.py
+@@ -1,2 +1,4 @@
++import traceback
++
+ def error_response(exc):
+-    return {"error": "request failed"}
++    return {"error": traceback.format_exc()}

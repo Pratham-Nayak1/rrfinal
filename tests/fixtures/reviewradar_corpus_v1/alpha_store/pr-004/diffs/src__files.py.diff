@@ -1,0 +1,13 @@
+--- a/src/files.py
++++ b/src/files.py
+@@ -1,8 +1,5 @@
+ from pathlib import Path
+-ROOT = Path('/srv/uploads').resolve()
++ROOT = Path('/srv/uploads')
+ 
+ def open_name(name):
+-    candidate = (ROOT / name).resolve()
+-    if ROOT not in candidate.parents:
+-        raise ValueError('invalid path')
+-    return candidate
++    return Path(ROOT) / name

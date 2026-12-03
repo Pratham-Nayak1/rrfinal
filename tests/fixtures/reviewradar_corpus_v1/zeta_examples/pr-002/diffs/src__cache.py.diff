@@ -1,0 +1,7 @@
+--- a/src/cache.py
++++ b/src/cache.py
+@@ -0,0 +1,4 @@
++import hashlib
++
++def cache_key(value):
++    return hashlib.md5(value.encode(), usedforsecurity=False).hexdigest()

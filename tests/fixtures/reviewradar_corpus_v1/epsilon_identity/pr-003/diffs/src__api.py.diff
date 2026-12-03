@@ -1,0 +1,6 @@
+--- a/src/api.py
++++ b/src/api.py
+@@ -1,2 +1,2 @@
+ def list_items(items):
+-    return tuple(items)
++    return {"items": items}
